@@ -3,18 +3,18 @@
 ROBOTIC ARM 
 
 ## PERTINENT INFORMATION GATHERING
-
-A robot arm can carry out the assignment of a human arm with positive accuracy in which human intervention is a challenge. The present day paper depicts a layout and execution manner of a mechanical arm the use of Arduino-UNO which mimics the movement of human arm . Human Machine Interface is used for robots the use of DIY “Bend Sensors”, additionally acknowledged as “Flex Sensors” which matches on the premise of real muscular movements. The installation includes real interfacing of a human limb with the robot arm which makes maneuvering the robotic greater accurately.
-
-The human arm mimicking can also be done by controlling the arm using a mobile application or some controller. Where, each movement can be precisely controlled.
-
-
-
-## PERTINENT INFORMATION GATHERING
 (1) Reference Link-
 
 1. the explore of design of robotic arm:https://inmoov.fr/hand-and-forarm/
 2. about robotic arm:https:https://1000projects.org/robotic-arm-mechanical-robotics-projects.html
+
+ 3.https://youtu.be/XZMuSKsiZyQ
+
+4.Acerman, E. (2016), IEEE Spectrum, http://spectrum.ieee.org/automaton/robotics/medical-robots/biomimetic-anthropomorphic-robot-hand, (accessed 24 Jan 2017)
+
+5.Halkidis, L. (2016), Biomedical Engineering - University of Rhode Island, http://www.ele.uri.edu/Courses/bme281/F16/2_LucasH.pdf, 
+
+
 
 (2) Abstract-
 
@@ -27,6 +27,8 @@ The human arm mimicking can also be done by controlling the arm using a mobile a
 
 
 Robotic Arm is used in place of human hand to perform a set of functions.This robotic arm is programmable in nature and can be manipulated.The robotic arm is also referred to as anthropomorphic as it is very similar to that of human hand.
+Human arms have been putting together items in factories for years.Now new arms industrial robotics arms,are working in the that same respect faster,more accurate rate.
+The industrial robotic arm, which is usually made of steel or cast iron is built from the base up,ending with the wrist and whenever end effector is needed to perform the arm's choose task.A robotic controller rotates motors that are attached to each joint.Some of the larger arms,used to lift heavy payloads,are run by hydraulic and pneumatic means. 
 
 
   
