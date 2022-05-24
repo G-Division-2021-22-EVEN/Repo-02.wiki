@@ -1,8 +1,28 @@
-                                                     ROBOTIC ARM THAT MIMICS HUMAN ARM
+# NEED STATEMENT:
 
-INTRODUCTION:
-  A robot arm can carry out the assignment of a human arm with positive accuracy in which human intervention is a challenge. The present day paper depicts a layout and execution manner of a mechanical arm the use of Arduino-UNO which mimics the movement of human arm . Human Machine Interface is used for robots the use of DIY “Bend Sensors”, additionally acknowledged as “Flex Sensors” which matches on the premise of real muscular movements. The installation includes real interfacing of a human limb with the robot arm which makes maneuvering the robotic greater accurately.
+ROBOTIC ARM 
 
-The human arm mimicking can also be done by controlling the arm using a mobile application or some controller. Where, each movement can be precisely controlled.
+
+
+## PERTINENT INFORMATION GATHERING
+(1) Reference Link-
+
+1. the explore of design and production of amazing animatronic flowers:https://youtu.be/A3wpNoZmb7Y
+2. Ever Blooming Mechanical Tulip:https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323
+3.Blue Bloom : 3D printed Mechanized flower: https://youtu.be/HCqdY5u-bic
+5.https://www.youtube.com/watch?v=5KxzI7kZFfo&t=288s
+6.https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpYT1V4aUp3MERoNGFWTGpIWHd4SFhxSHZXQXxBQ3Jtc0trcWZwRWdobm91MnpaODcxWlo2Mm44bE1fdHI1b2lneC1yRG5NVTdpa1VpdmtYWEdCNFl4MEwtRE56SVNJckJ5cUwwZzlxZEN5LUNaWm14VGswcjdFVGpFbkNxUmNBREx0eTZUTElEaXZJejhrek10dw&q=https%3A%2F%2Fwww.keithnewsteadautomata.com%2F&v=qG7qTXxF7x8
+7.Built using simple DC [servos](https://en.wikipedia.org/wiki/Servomechanism).
+
+(2) Abstract-
+
+
+
+![image](https://user-images.githubusercontent.com/105341512/170070628-fec84354-64ad-4c2b-a59a-db88df23193d.png)
+
+Robotic Arm is used in place of human hand to perform a set of functions.This robotic arm is 
+
+
+  
 
 
