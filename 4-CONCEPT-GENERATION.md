@@ -9,6 +9,14 @@
 |5.    |SHOULD MOVE FRONT AND BACK
 
 ##
-**FUNCTION TREE**
+**4.2 FUNCTION TREE**
 
+![image](https://user-images.githubusercontent.com/105341512/170454994-50aa5fe0-8cf9-4769-9077-f19406157cf1.png)
+
+
+##
+**4.3 MORPHOLOGICAL CHART**
+
+##
+**4.4 GENERATED CONCEPTS**
 
