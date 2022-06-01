@@ -20,3 +20,20 @@
 ##
 **4.4 GENERATED CONCEPTS**
 
+##
+**DESIGN 1:**
+![IMG_20220530_200815](https://user-images.githubusercontent.com/104994891/171015013-fb8a5256-af9e-4e0e-9d18-938236e10031.jpg)
+
+##
+**DESIGN 2:**
+![IMG_20220530_200748](https://user-images.githubusercontent.com/104994891/171015038-d9c41673-622e-40c1-8ba0-cf4adeb1499e.jpg)
+
+##
+**DESIGN 3:**
+![IMG_20220530_200718](https://user-images.githubusercontent.com/104994891/171015054-562970e8-2e27-44d3-8f6c-a6ef664d34b2.jpg)
+
+##
+**DESIGN 4:**
+![IMG_20220530_200647](https://user-images.githubusercontent.com/104994891/171015069-5ee91499-fed5-4839-999c-8929740fc5dc.jpg)
+
+
