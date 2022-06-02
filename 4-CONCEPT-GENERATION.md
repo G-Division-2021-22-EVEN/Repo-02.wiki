@@ -11,7 +11,8 @@
 ##
 **4.2 FUNCTION TREE**
 
-![image](https://user-images.githubusercontent.com/105341512/170454994-50aa5fe0-8cf9-4769-9077-f19406157cf1.png)
+![image](https://user-images.githubusercontent.com/105341512/171596936-993f8a2f-19a7-4b66-9c8e-ba52d004e07b.png)
+
 
 
 ##
