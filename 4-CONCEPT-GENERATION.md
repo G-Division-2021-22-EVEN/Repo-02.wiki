@@ -33,7 +33,8 @@
 
 ##
 **DESIGN 2:**
-![IMG_20220530_200748](https://user-images.githubusercontent.com/104994891/171015038-d9c41673-622e-40c1-8ba0-cf4adeb1499e.jpg)
+![exploration dog bot](https://user-images.githubusercontent.com/104972268/172522143-cc87d309-a0ff-47f5-8d4f-67e445d029e2.jpeg)
+
 
 ##
 **DESIGN 3:**
