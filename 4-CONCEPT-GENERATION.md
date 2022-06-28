@@ -31,9 +31,13 @@
 **DESIGN 1:**
 ![IMG_20220530_200815](https://user-images.githubusercontent.com/104994891/171015013-fb8a5256-af9e-4e0e-9d18-938236e10031.jpg)
 
+
+
 ##
 **DESIGN 2:**
-![exploration dog bot](https://user-images.githubusercontent.com/104972268/172522143-cc87d309-a0ff-47f5-8d4f-67e445d029e2.jpeg)
+![image](https://user-images.githubusercontent.com/105341512/176238710-31520c3a-6ce0-4f7b-a54f-39cf11e239ae.png)
+
+
 
 
 ##
