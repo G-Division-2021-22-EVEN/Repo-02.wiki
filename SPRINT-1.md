@@ -1,3 +1,6 @@
+
+![exploration leg 1](https://user-images.githubusercontent.com/104971168/182030998-96b2e258-378a-4453-a688-cd78361c1ac2.jpeg)
+![exploration leg 1](https://user-images.githubusercontent.com/104971168/182031010-4ef8b8c8-2c2b-4d6c-aec3-3f9910b4abc4.jpeg)
 a) SUBSYSTEM NAME:
 
    LEGS
