@@ -35,7 +35,7 @@
 
 ##
 **DESIGN 2:**
-![selected design](https://user-images.githubusercontent.com/104971168/186331690-e2ee05b4-b329-4526-9f24-b3f7a9055acb.jpeg)
+![WhatsApp Image 2022-08-24 at 10 17 57 AM](https://user-images.githubusercontent.com/104971168/186331922-6c36e988-9dbb-44f4-9e46-48ab51a9ac8e.jpeg)
 
 
 
