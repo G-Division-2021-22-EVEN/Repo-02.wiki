@@ -35,7 +35,7 @@
 
 ##
 **DESIGN 2:**
-![image](https://user-images.githubusercontent.com/105341512/176241635-1c85a4c9-380f-444c-96f2-4596527b0213.png)
+![selected design](https://user-images.githubusercontent.com/104971168/186331690-e2ee05b4-b329-4526-9f24-b3f7a9055acb.jpeg)
 
 
 
